@@ -1,0 +1,18 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "name": "App developer"
+  },
+  "description": "Personal knowledge, memory and adaptive learning infrastructure.",
+  "interface": {
+    "capabilities": [],
+    "category": "Other",
+    "defaultPrompt": null,
+    "developerName": "App developer",
+    "displayName": "ENGRAM",
+    "longDescription": "Personal knowledge, memory and adaptive learning infrastructure.",
+    "shortDescription": "Personal knowledge, memory and adaptive learning infrastructure."
+  },
+  "name": "dev-6b1acc13dfd48191938249d12456c7c4",
+  "version": "1.0.0"
+}
