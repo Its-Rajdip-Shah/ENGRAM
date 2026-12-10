@@ -1,0 +1,17 @@
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+*.db
+*.db-*
+*.bolt
+*.plist
+*.tar
+*.tar.gz
+*.zip
+mcp_config.json
+ngrok.yml
+ngrok.yaml
+backups/
+recovered/

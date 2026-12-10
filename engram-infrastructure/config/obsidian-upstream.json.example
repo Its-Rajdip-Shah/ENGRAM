@@ -1,0 +1,8 @@
+{
+  "name": "obsidian",
+  "url": "http://127.0.0.1:27123/mcp/",
+  "protocol": "streamable-http",
+  "headers": {
+    "Authorization": "Bearer REPLACE_LOCALLY"
+  }
+}

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>local.engram.ngrok</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>ABSOLUTE_NGROK_BINARY</string>
+    <string>http</string>
+    <string>--config</string>
+    <string>ABSOLUTE_NGROK_CONFIG</string>
+    <string>--url</string>
+    <string>HTTPS_NGROK_ORIGIN</string>
+    <string>127.0.0.1:8080</string>
+  </array>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+</dict>
+</plist>
